@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Social Media HQ</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <!-- Left Sidebar: Platform/Account Grid -->
+    <div class="sidebar">
+      <h1>Social HQ</h1>
+      <div id="accountGrid"></div>
+      <button id="addPlatformBtn" class="add-btn">+ Add Platform</button>
+    </div>
+
+    <!-- Main Content: Active View -->
+    <div class="main-content">
+      <div id="activeView">
+        <!-- BrowserView renders here -->
+      </div>
+    </div>
+
+    <!-- Right Sidebar: AI Assistant -->
+    <div class="ai-sidebar">
+      <h2>AI Assistant</h2>
+      <textarea id="aiContext" placeholder="Paste comment/message context here..."></textarea>
+      <button id="generateBtn">Generate Response</button>
+      <div id="aiResponse"></div>
+    </div>
+  </div>
+
+  <!-- Modal for adding platform -->
+  <div id="modal" class="modal hidden">
+    <div class="modal-content">
+      <h3 id="modalTitle">Add Platform</h3>
+      <div id="modalBody"></div>
+      <div class="modal-actions">
+        <button id="modalCancel" class="modal-btn cancel">Cancel</button>
+        <button id="modalConfirm" class="modal-btn confirm">Add</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="renderer.js"></script>
+</body>
+</html>

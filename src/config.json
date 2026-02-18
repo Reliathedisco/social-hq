@@ -1,0 +1,24 @@
+{
+  "accounts": {
+    "instagram": [
+      { "name": "Reli Music", "url": "https://instagram.com/relimusic" },
+      { "name": "IntegrateAPI", "url": "https://instagram.com/integrateapi" },
+      { "name": "Personal", "url": "https://instagram.com/reli" }
+    ],
+    "twitter": [
+      { "name": "Reli Music", "url": "https://twitter.com/relimusic" },
+      { "name": "IntegrateAPI", "url": "https://twitter.com/integrateapi" }
+    ],
+    "linkedin": [
+      { "name": "Personal", "url": "https://linkedin.com/in/reli" },
+      { "name": "Reli Music LLC", "url": "https://linkedin.com/company/reli-music" }
+    ],
+    "facebook": [
+      { "name": "Reli Music", "url": "https://facebook.com/relimusic" }
+    ],
+    "reddit": [
+      { "name": "Main", "url": "https://reddit.com" }
+    ]
+  },
+  "anthropicApiKey": "sk-ant-your-key-here"
+}
